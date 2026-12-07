@@ -1,0 +1,10 @@
+<main *transloco="let t">
+  <button type="button" class="lang-switch" (click)="toggleLanguage()">
+    {{ t('language.switch') }}
+  </button>
+
+  <section class="hero">
+    <h1>{{ t('hero.greeting') }}</h1>
+    <p>{{ t('hero.subtitle') }}</p>
+  </section>
+</main>
